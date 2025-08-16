@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <style>/* Body styling */
+body {
+  background-color: #000;
+  margin: 0;
+  padding: 0;
+  color: #f0f0f0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main content container */
+div {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #111;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+/* Heading */
+h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #ffcc00; /* Yellow */
+}
+
+/* Paragraphs */
+p {
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+/* Emphasis */
+strong:nth-of-type(1) {
+  color: #ffcc00; /* Yellow */
+}
+
+strong:nth-of-type(2) {
+  color: #00ff99; /* Green */
+}
+
+strong:nth-of-type(3) {
+  color: #ff6600; /* Orange */
+}
+
+strong:nth-of-type(4),
+strong:nth-of-type(5) {
+  color: #00ff99; /* Green */
+}
+
+strong:nth-of-type(6) {
+  color: #ffcc00; /* Yellow */
+}
+
+/* Horizontal rule */
+hr {
+  border: none;
+  height: 2px;
+  background-color: #333;
+  margin: 20px auto;
+  width: 80%;
+}
+@keyframes flicker {
+  0%, 100% { opacity: 1; text-shadow: 0 0 5px currentColor, 0 0 10px currentColor; }
+  50% { opacity: 0.8; text-shadow: 0 0 2px currentColor, 0 0 5px currentColor; }
+}
+
+strong:hover {
+  animation: flicker 0.6s infinite;
+  color: #ffcc00;
+  cursor: pointer;
+}
+div:hover {
+  transform: perspective(600px) rotateY(3deg);
+  transition: transform 0.5s ease;
+}
+h2 {
+  background: linear-gradient(90deg, #ffcc00, #00ff99, #ff6600);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: background-position 0.5s ease;
+  background-size: 200% 100%;
+  background-position: left;
+}
+
+h2:hover {
+  background-position: right;
+}
+@keyframes pulse {
+  0% { transform: scale(1); text-shadow: none; }
+  50% { transform: scale(1.1); text-shadow: 0 0 10px currentColor; }
+  100% { transform: scale(1); text-shadow: none; }
+}
+
+strong:hover {
+  animation: pulse 0.6s ease-in-out infinite;
+}
+div:hover {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.4s ease;
+}
+/* Body styling */
+body {
+  background-color: #000;
+  margin: 0;
+  padding: 0;
+  color: #f0f0f0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main content container with glassmorphism */
+div {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.05); /* semi-transparent */
+  border-radius: 12px;
+  backdrop-filter: blur(10px); /* frosted glass effect */
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.05);
+  transition: all 0.4s ease;
+}
+
+/* Heading */
+h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #ffcc00; /* Yellow */
+}
+
+/* Paragraphs */
+p {
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+/* Emphasis colors */
+strong:nth-of-type(1) {
+  color: #ffcc00; /* Yellow */
+}
+
+strong:nth-of-type(2) {
+  color: #00ff99; /* Green */
+}
+
+strong:nth-of-type(3) {
+  color: #ff6600; /* Orange */
+}
+
+strong:nth-of-type(4),
+strong:nth-of-type(5) {
+  color: #00ff99; /* Green */
+}
+
+strong:nth-of-type(6) {
+  color: #ffcc00; /* Yellow */
+}
+
+/* Horizontal rule */
+hr {
+  border: none;
+  height: 2px;
+  background-color: #333;
+  margin: 20px auto;
+  width: 80%;
+}
+/* Glassy heading style */
+h1 {
+  text-align: center;
+  font-size: 3em;
+  color: #ffcc00;
+  margin: 40px auto 20px;
+  padding: 15px 30px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+  transition: transform 0.4s ease, text-shadow 0.4s ease;
+}
+
+/* Hover effect */
+h1:hover {
+  transform: scale(1.05);
+  text-shadow: 0 0 10px #ffcc00, 0 0 20px #ffcc00;
+  cursor: default;
+}
+
+div:hover {
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.1);
+}
+
+</style>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+ <h1>Who is Hrishit Khare?</h1>
+
+ <hr>
+<body>
+    
+<div style="max-width: 800px; margin: 40px auto; font-family: Arial, sans-serif; line-height: 1.6;">
+  <h2>👨‍💻 Hrishit Khare</h2>
+  <p>
+    I'm <strong>Hrishit Khare</strong> — an <strong>ethical hacker</strong> with a passion for digital creativity and online exploration. I specialize in crafting unique <strong>2D animated profile pictures using Blender</strong>, blending art and tech in fresh ways. When I'm not diving into cybersecurity or animation, you'll find me immersed in the world of <strong>Roblox</strong>.
+  </p>
+  <p>
+    I’m known for consistently sharing insights and critiques on <strong>Twitter</strong>, especially when it comes to organizational practices that deserve a closer look. While I prefer to keep my other social platforms private, my Twitter is where I stay active and engaged.
+    
+    
+<hr>
+
+
+</div>
+
+<!-- Second Section -->
+<div class="more-info">
+  <h2>📚 More About Me</h2>
+  <p>
+    I am a student at <strong>DPSGMR</strong> — <em>Delhi Public School Ghaziabad Meerut Road</em>, where I explore academics with the same curiosity I bring to tech and creativity. Born on <strong>May 12, 2015</strong>, I’m currently <strong>10 years old</strong> and already diving deep into the world of ethical hacking, animation, and digital expression. Whether it's scripting in Roblox or experimenting in Blender, I love pushing boundaries and learning new things every day.
+
+    <!-- Dropdown Button -->
+<div class="dropdown-container"
+</div>
+
+<!-- Hidden Thank You Section -->
+<div id="thankYou" class="thank-you hidden">
+  <h2>Thank You</h2>
+  <p>
+    I appreciate you taking the time to learn more about me. Stay curious, stay creative, and keep exploring! And one ore thing the files that are gotten using OSINT methods are putted in some sort of private resporatory using Github
+  </p>
+</div>
+
+  </p>
+</div>
+
+</div>
+
+</html>
